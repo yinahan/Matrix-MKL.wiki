@@ -1,4 +1,10 @@
-This project examines a matrix-regularized multiple kernel learning (MKL) technique based on a notion of (r, p) norms. For the problem of learning a linear combination in the support vector machine-based framework, model complexity is typically controlled using various regularization strategies on the combined kernel weights. Recent research has developed a generalized ℓ p -norm MKL framework with tunable variable p(p ≥ 1) to support controlled intrinsic sparsity. Unfortunately, this “1-D” vector ℓ p -norm hardly exploits potentially useful information on how the base kernels “interact.” To allow for higher order kernel-pair relationships, we extend the “1-D” vector ℓ p -MKL to the “2-D” matrix (r, p) norms (1 ≤ r, p <; ∞). We develop a new formulation and an efficient optimization strategy for (r, p)-MKL with guaranteed convergence. A theoretical analysis and experiments on seven UCI data sets shed light on the superiority of (r, p)-MKL over ℓ p -MKL in various scenarios.
+This project examines a matrix-regularized multiple kernel learning (MKL) technique based on a notion of (r, p) norms. 
+This extends vector p-norm regularization and helps explore the dependences and interactions among kernels leading to
+better performance. We gave a simple alternating optimization with closed-form solution for the kernel weights and shown
+the global convergence of the proposed problem that can always be guaranteed. We analyzed such a regularizer using a
+Rademacher complexity bound, and we also proved that (r, p)-norm MKL yields strictly better generalization bounds than
+p-norm MKL. Finally, we reported the results of (r, p)-MKL on several publicly available data sets. (r, p)-MKL was shown
+to achieve consistently superior performances to canonical p-MKL, demonstrating the benefits of revealing the higher order kernel-pair relationships. Nevertheless, this paper constitutes only a preliminary study and that a deeper analysis with more expressive formulation and efficient solving strategy should be further investigated.
 
 Published in: IEEE Transactions on Neural Networks and Learning Systems ( Volume: 29 , Issue: 10 , Oct. 2018 )
 Page(s): 4997 - 5007
